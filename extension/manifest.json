@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "StudySupporter Link",
+  "version": "1.0",
+  "description": "Metin seçildiğinde arka plandaki StudySupporter masaüstü uygulamasına gönderir.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8080/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}

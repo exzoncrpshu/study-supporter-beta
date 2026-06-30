@@ -1,0 +1,8 @@
+/* 
+ * StudySupporter v4.0 — Legacy QSS file.
+ * This file is kept for backward compatibility only.
+ * The actual styles are now generated dynamically by 
+ * ui/design_tokens.py → generate_qss() at runtime.
+ * 
+ * See: design_tokens.py for token-based theme system.
+ */
